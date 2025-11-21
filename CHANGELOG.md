@@ -16,6 +16,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Implement `GoogleAdsConnector` with batch and streaming GAQL support
+- Document connector usage and configuration in `README.md`
+
+### Changed
+
+- Replace generic Google API dependencies with Google Ads SDK (`google-ads` 40.0.0) and supporting libs
+
 ---
 
 ## Version History
